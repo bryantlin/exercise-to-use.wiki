@@ -11,7 +11,7 @@ Build healthier phone habits by unlocking apps through exercise.
 感謝你使用 **Exercise Lock**！  
 如果在使用過程中遇到任何問題，或有功能建議與回饋，請透過以下方式聯絡我們：
 
-📧 客服信箱： support@exerciselock.app  
+📧 客服信箱： nashdotlin@gmail.com  
 （請附上裝置型號與 iOS 版本，方便我們更快協助你）
 
 ---
@@ -26,7 +26,7 @@ A：請前往 iPhone：
 **Q：為什麼運動完成後沒有立即解鎖？**  
 A：由於 iOS 系統限制，鎖定／解鎖可能會稍有延遲。建議：
 - 確認運動資料已寫入「健康」App  
-- 重新開啟 Exercise Lock 以立即更新狀態  
+- 可開啟 Exercise Lock 以立即更新狀態  
 - 開啟「背景 App 重新整理」，避免強制關閉 App
 
 **Q：7 天免費試用結束後會怎樣？**  
@@ -51,7 +51,7 @@ A：試用結束後將自動續訂並收費。若不想繼續使用，請在試�
 Thank you for using **Exercise Lock**!  
 If you encounter any issues or have suggestions, please contact us:
 
-📧 Support Email: support@exerciselock.app  
+📧 Support Email:   nashdotlin@gmail.com
 (Please include your device model and iOS version for faster assistance.)
 
 ---
@@ -64,7 +64,7 @@ A: Go to iPhone Settings → Apple ID → Subscriptions, then select Exercise Lo
 **Q: Why isn’t the app unlocking immediately after I exercise?**  
 A: Due to iOS background processing limitations, there may be a short delay. Please:
 - Ensure workout data is saved in the Health app  
-- Reopen Exercise Lock to refresh status  
+- Open Exercise Lock to refresh status  
 - Enable “Background App Refresh” and avoid force-closing the app
 
 **Q: What happens after the 7-day free trial?**  
