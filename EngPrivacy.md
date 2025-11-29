@@ -1,6 +1,6 @@
 # Exercise Lock Privacy Policy
 
-Last updated: 2025-11-27
+Last updated: 2025-11-29
 
 Thank you for using **Exercise Lock** (the “App”). We value your privacy and are committed to protecting your personal data. This Privacy Policy explains how the App collects, uses, and protects your information.
 
