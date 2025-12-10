@@ -51,7 +51,7 @@ A：試用結束後將自動續訂並收費。若不想繼續使用，請在試�
 Thank you for using **Exercise Lock**!  
 If you encounter any issues or have suggestions, please contact us:
 
-📧 Support Email:   nashdotlin@gmail.com
+📧 Support Email: bryant530@gmail.com
 (Please include your device model and iOS version for faster assistance.)
 
 ---
