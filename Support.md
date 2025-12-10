@@ -11,7 +11,7 @@ Build healthier phone habits by unlocking apps through exercise.
 感謝你使用 **Exercise Lock**！  
 如果在使用過程中遇到任何問題，或有功能建議與回饋，請透過以下方式聯絡我們：
 
-📧 客服信箱： nashdotlin@gmail.com  
+📧 客服信箱： bryant530@gmail.com  
 （請附上裝置型號與 iOS 版本，方便我們更快協助你）
 
 ---
